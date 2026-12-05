@@ -1,0 +1,357 @@
+[
+  {
+    "id": 977,
+    "name": "Box squat",
+    "description": "<ol>\n<li><strong>Set up the box:</strong> Position the box behind you, about 3 feet from a squat rack if you're using a barbell. Choose a height that allows you to squat down and gently tap your glutes on the box with your back straight.</li>\n<li><strong>Stand with proper form:</strong> Stand with your feet shoulder-width apart, toes pointed slightly outward. Engage your core and keep your back neutral. If using a barbell, rack it at shoulder height.</li>\n<li><strong>Lower down:</strong> Sit back as if going to sit on a chair, bending your knees and lowering your hips towards the box. Keep your core tight and back straight throughout the movement.</li>\n<li><strong>Controlled descent:</strong> Descend in a controlled manner until your glutes gently touch the box. Don't plop down.</li>\n<li><strong>Pause and press up:</strong> Briefly pause at the bottom with your back straight and core engaged. Then, press through your heels to drive yourself back up to the starting position.</li>\n</ol>\n<p>Improvements in coordination, balance and endurance, toning of the leg and buttock muscles and an overall increase in bone density eliminating the risk of osteoporosis.</p>\n",
+    "category": "Legs",
+    "muscles": [
+      {
+        "id": 8,
+        "name": "Glutes"
+      },
+      {
+        "id": 10,
+        "name": "Quads"
+      },
+      {
+        "id": 15,
+        "name": "Soleus"
+      }
+    ],
+    "musclesSecondary": [],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/977/3124c091-6395-4377-96c5-56048b627ceb.png",
+    "author": "clafal",
+    "license": "CC-BY-SA 4"
+  },
+  {
+    "id": 73,
+    "name": "Bench Press",
+    "description": "<p>Lay down on a bench, the bar should be directly above your eyes, the knees are somewhat angled and the feet are firmly on the floor. Concentrate, breath deeply and grab the bar more than shoulder wide. Bring it slowly down till it briefly touches your chest at the height of your nipples. Push the bar up.</p>\n<p>If you train with a high weight it is advisable to have a <em>spotter</em> that can help you up if you can't lift the weight on your own.</p>\n<p>With the width of the grip you can also control which part of the chest is trained more:</p>\n<ul>\n<li>wide grip: outer chest muscles</li>\n<li>narrow grip: inner chest muscles and triceps</li>\n</ul>\n",
+    "category": "Chest",
+    "muscles": [
+      {
+        "id": 4,
+        "name": "Chest"
+      }
+    ],
+    "musclesSecondary": [
+      {
+        "id": 2,
+        "name": "Shoulders"
+      },
+      {
+        "id": 5,
+        "name": "Triceps"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 1,
+        "name": "Barbell"
+      },
+      {
+        "id": 8,
+        "name": "Bench"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/192/Bench-press-1.png",
+    "author": "sistab2",
+    "license": "CC-BY-SA 3"
+  },
+  {
+    "id": 184,
+    "name": "Deadlifts",
+    "description": "<p>Stand firmly, with your feet slightly more than shoulder wide apart. Stand directly behind the bar where it should barely touch your shin, your feet pointing a bit out. Bend down with a straight back, the knees also pointing somewhat out. Grab the bar with a shoulder wide grip, one overhand, one underhand (mixed grip).</p>\n<p>Pull the weight up. At the highest point make a slight hollow back and pull the bar back. Hold 1 or 2 seconds that position. Go down, making sure the back is not bent. Once down you can either go back again as soon as the weights touch the floor, or make a pause, depending on the weight.</p>\n",
+    "category": "Back",
+    "muscles": [
+      {
+        "id": 12,
+        "name": "Lats"
+      }
+    ],
+    "musclesSecondary": [
+      {
+        "id": 8,
+        "name": "Glutes"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 1,
+        "name": "Barbell"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/184/1709c405-620a-4d07-9658-fade2b66a2df.jpeg",
+    "author": "wger.de",
+    "license": "CC-BY-SA 3"
+  },
+  {
+    "id": 1551,
+    "name": "Push-Up",
+    "description": "<p>The push-up is a fundamental bodyweight exercise that targets the chest, arms, and shoulders while engaging the core for stability. It requires no equipment and is excellent for building upper body strength.</p>\n<p>Instructions:</p>\n<ol>\n<li>Start in a plank position with hands placed slightly wider than shoulder-width, feet together, and body in a straight line from head to heels.</li>\n<li>Engage your core and lower your body by bending your elbows, keeping them close to your body or flared slightly outward.</li>\n<li>Lower until your chest nearly touches the ground while maintaining a neutral spine.</li>\n<li>Push through your palms to return to the starting position, fully extending your arms.</li>\n</ol>\n",
+    "category": "Chest",
+    "muscles": [
+      {
+        "id": 4,
+        "name": "Chest"
+      }
+    ],
+    "musclesSecondary": [
+      {
+        "id": 2,
+        "name": "Shoulders"
+      },
+      {
+        "id": 6,
+        "name": "Abs"
+      },
+      {
+        "id": 5,
+        "name": "Triceps"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/1551/a6a9e561-3965-45c6-9f2b-ee671e1a3a45.png",
+    "author": "Settebello",
+    "license": "CC-BY-SA 4"
+  },
+  {
+    "id": 475,
+    "name": "Pull-ups",
+    "description": "<p>Grab the pull up bar with a wide grip, the body is hanging freely. Keep your chest out and pull yourself up till your chin reaches the bar or it touches your neck, if you want to pull behind you. Go with a slow and controlled movement down, always keeping the chest out.</p>\n",
+    "category": "Back",
+    "muscles": [
+      {
+        "id": 12,
+        "name": "Lats"
+      }
+    ],
+    "musclesSecondary": [
+      {
+        "id": 2,
+        "name": "Shoulders"
+      },
+      {
+        "id": 1,
+        "name": "Biceps"
+      },
+      {
+        "id": 9,
+        "name": "Trapezius"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 6,
+        "name": "Pull-up bar"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/475/b0554016-16fd-4dbe-be47-a2a17d16ae0e.jpg",
+    "author": "wger.de",
+    "license": "CC-BY-SA 3"
+  },
+  {
+    "id": 458,
+    "name": "Plank",
+    "description": "<p>Get into a position on the floor supporting your weight on your forearms and toes. Arms are bent and directly below the shoulder.</p>\n<p>Keep your body straight at all times and hold this position as long as possible. To increase difficulty an arm or leg can be raised while performing this exercise.</p>\n",
+    "category": "Abs",
+    "muscles": [
+      {
+        "id": 14,
+        "name": "Obliquus externus abdominis"
+      },
+      {
+        "id": 6,
+        "name": "Abs"
+      }
+    ],
+    "musclesSecondary": [
+      {
+        "id": 1,
+        "name": "Biceps"
+      },
+      {
+        "id": 10,
+        "name": "Quads"
+      },
+      {
+        "id": 5,
+        "name": "Triceps"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/458/b7bd9c28-9f1d-4647-bd17-ab6a3adf5770.png",
+    "author": "YYCfit / BFad07",
+    "license": "CC-BY-SA 3"
+  },
+  {
+    "id": 984,
+    "name": "Lunges",
+    "description": "<p>Starting position:</p>\n<p>Stand with back straight.</p>\n<p>Steps:</p>\n<ol>\n<li>Take a large step forward with your left leg.</li>\n<li>Bring your pelvis down until you almost touch the floor with your right knee.</li>\n<li>Bring your pelvis back up.</li>\n<li>Return to the starting position by stepping back.</li>\n<li>Repeat, switching legs each time.</li>\n</ol>\n",
+    "category": "Legs",
+    "muscles": [
+      {
+        "id": 8,
+        "name": "Glutes"
+      },
+      {
+        "id": 10,
+        "name": "Quads"
+      }
+    ],
+    "musclesSecondary": [
+      {
+        "id": 11,
+        "name": "Hamstrings"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/984/5c7ffe68-e7b2-47f3-a22a-f9cc28640432.png",
+    "author": "",
+    "license": "CC-BY-SA 4"
+  },
+  {
+    "id": 95,
+    "name": "Biceps Curl With Cable",
+    "description": "<p>Stand around 30 - 40cm away from the cable, the feet are firmly on the floor. Take the bar and lift the weight with a fast movements. Lower the weight as with the dumbbell curls slowly and controlled.</p>\n",
+    "category": "Arms",
+    "muscles": [
+      {
+        "id": 1,
+        "name": "Biceps"
+      }
+    ],
+    "musclesSecondary": [],
+    "equipment": [
+      {
+        "id": 12,
+        "name": "Cable machine"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/129/Standing-biceps-curl-1.png",
+    "author": "wger.de",
+    "license": "CC-BY-SA 3"
+  },
+  {
+    "id": 566,
+    "name": "Shoulder Press, Barbell",
+    "description": "<p>Sit on a bench, the back rest should be almost vertical. Take a barbell with a shoulder wide grip and bring it up to chest height. Press the weight up, but don't stretch the arms completely. Go slowly down and repeat.</p>\n",
+    "category": "Shoulders",
+    "muscles": [
+      {
+        "id": 2,
+        "name": "Shoulders"
+      }
+    ],
+    "musclesSecondary": [],
+    "equipment": [
+      {
+        "id": 1,
+        "name": "Barbell"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/119/seated-barbell-shoulder-press-large-1.png",
+    "author": "wger.de",
+    "license": "CC-BY-SA 3"
+  },
+  {
+    "id": 1637,
+    "name": "Single arm row",
+    "description": "<p>Sitting on the ground, use a high cable in a single grip, to do lat pulldowns with a focus on a long stretch in the lats.</p>\n",
+    "category": "Back",
+    "muscles": [
+      {
+        "id": 12,
+        "name": "Lats"
+      }
+    ],
+    "musclesSecondary": [],
+    "equipment": [
+      {
+        "id": 12,
+        "name": "Cable machine"
+      },
+      {
+        "id": 9,
+        "name": "Incline bench"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/1637/a1fbe83a-a3e5-49f6-a2c2-5d5b533c2be8.png",
+    "author": "Rottekongen",
+    "license": "CC-BY-SA 4"
+  },
+  {
+    "id": 167,
+    "name": "Crunches",
+    "description": "<p>Lay down on your back a soft surface, the feet are on the floor. Ask a partner or use some other help (barbell, etc.) to keep them fixed, your hands are behind your head. From this position move your upper body up till your head or elbows touch your knees. Do this movement by rolling up your back.</p>\n",
+    "category": "Abs",
+    "muscles": [
+      {
+        "id": 6,
+        "name": "Abs"
+      }
+    ],
+    "musclesSecondary": [
+      {
+        "id": 3,
+        "name": "Serratus anterior"
+      }
+    ],
+    "equipment": [
+      {
+        "id": 4,
+        "name": "Gym mat"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/91/Crunches-1.png",
+    "author": "wger.de",
+    "license": "CC-BY-SA 3"
+  },
+  {
+    "id": 1243,
+    "name": "Double Leg Calf Raise",
+    "description": "<p>The double leg heel raise is important to strengthen and create control and stability around the ankle and knee, and provide balance and control for the hip and pelvis.</p>\n",
+    "category": "Legs",
+    "muscles": [
+      {
+        "id": 7,
+        "name": "Calves"
+      },
+      {
+        "id": 15,
+        "name": "Soleus"
+      }
+    ],
+    "musclesSecondary": [],
+    "equipment": [
+      {
+        "id": 7,
+        "name": "none (bodyweight exercise)"
+      }
+    ],
+    "image": "https://wger.de/media/exercise-images/1243/53d4fabe-c994-4907-873f-8d82813a9832.png",
+    "author": "erikocobra",
+    "license": "CC-BY-SA 4"
+  }
+]
