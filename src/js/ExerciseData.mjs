@@ -24,6 +24,7 @@ export function cleanExercise(record) {
     musclesSecondary: record.muscles_secondary.map(toOption),
     equipment: record.equipment.map(toOption),
     image: image?.image ?? "",
+    images: record.images.map((item) => item.image),
     author: record.license_author ?? "",
     license: record.license?.short_name ?? "",
   };

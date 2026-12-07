@@ -14,6 +14,11 @@
   box-sizing: border-box;
 }
 
+/* Elements with the hidden attribute stay hidden even when a class sets display. */
+[hidden] {
+  display: none !important;
+}
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -197,5 +202,212 @@ button {
 @media (min-width: 720px) {
   .filters {
     grid-template-columns: 2fr 1fr 1fr auto;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.count {
+  display: inline-block;
+  min-width: 1.5rem;
+  margin-left: 0.25rem;
+  padding: 0 0.4rem;
+  border-radius: 999px;
+  background: var(--orange);
+  color: var(--navy);
+  font-weight: 700;
+  text-align: center;
+}
+
+button.secondary {
+  border-color: var(--navy);
+  background: var(--white);
+  color: var(--navy);
+}
+
+button.danger {
+  border-color: var(--red);
+  background: var(--red);
+  color: var(--white);
+}
+
+button.added {
+  border-color: var(--teal);
+  background: var(--teal);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.card-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+/* Exercise details dialog */
+.details {
+  width: min(640px, calc(100% - 2rem));
+  max-height: calc(100% - 2rem);
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  color: var(--ink);
+}
+
+.details::backdrop {
+  background: rgb(20 33 61 / 60%);
+}
+
+.dialog-inner {
+  padding: 1rem 1.25rem;
+}
+
+.dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.dialog-header h2 {
+  margin: 0.25rem 0 0;
+  font-size: 1.5rem;
+  color: var(--navy);
+}
+
+.close {
+  flex: none;
+  width: 44px;
+  padding: 0;
+  border-color: var(--navy);
+  background: var(--white);
+  color: var(--navy);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.details h3 {
+  margin: 1rem 0 0.4rem;
+  font-family: var(--font-heading);
+  color: var(--navy);
+}
+
+.category {
+  margin: 0.5rem 0 0;
+  font-weight: 700;
+}
+
+.demo {
+  margin: 1rem 0 0;
+}
+
+.demo-media {
+  display: grid;
+  place-items: center;
+  min-height: 200px;
+  border-radius: 8px;
+  background: var(--cloud);
+}
+
+.demo-media img {
+  max-width: 100%;
+  max-height: 260px;
+  height: auto;
+  object-fit: contain;
+}
+
+.demo-media img.placeholder {
+  width: 96px;
+}
+
+.demo-caption {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+}
+
+.demo-nav {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0.5rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 6px;
+  background: var(--white);
+  outline: 1px solid var(--cloud);
+}
+
+.credit {
+  font-size: 0.85rem;
+}
+
+.dialog-actions {
+  position: sticky;
+  bottom: 0;
+  padding: 0.75rem 0 0.25rem;
+  background: var(--white);
+}
+
+/* Short messages after Add, Save, and Delete */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 1rem;
+  z-index: 10;
+  max-width: calc(100% - 2rem);
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  background: var(--navy);
+  color: var(--white);
+  opacity: 0;
+  transform: translate(-50%, 1rem);
+  transition:
+    opacity 0.2s,
+    transform 0.2s;
+  pointer-events: none;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .toast {
+    transition: none;
   }
 }

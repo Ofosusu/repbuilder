@@ -1,1 +1,124 @@
-/* Routine editor, summary, and workout mode styles (Weeks 6 and 7) */
+.routine-layout {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.panel {
+  padding: 1rem;
+  border-radius: 10px;
+  background: var(--white);
+  box-shadow: 0 1px 4px rgb(20 33 61 / 20%);
+}
+
+.panel h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.5rem;
+  color: var(--navy);
+}
+
+.save-form {
+  display: grid;
+  gap: 0.75rem;
+  align-items: end;
+}
+
+.save-form label,
+.item-fields label {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.routine-list,
+.saved-list {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.routine-item {
+  padding: 0.75rem;
+  border: 1px solid var(--cloud);
+  border-left: 4px solid var(--orange);
+  border-radius: 8px;
+}
+
+.item-head {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.item-head h3 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--navy);
+  overflow-wrap: anywhere;
+}
+
+.item-number {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: var(--navy);
+  color: var(--white);
+  font-weight: 700;
+}
+
+.routine-item .tags {
+  margin: 0.5rem 0;
+}
+
+.item-fields,
+.item-actions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+}
+
+.item-actions {
+  margin-top: 0.5rem;
+}
+
+.saved-list li {
+  display: grid;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid var(--cloud);
+  border-radius: 8px;
+}
+
+.saved-list span {
+  display: block;
+  font-size: 0.85rem;
+}
+
+.saved-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+}
+
+.empty {
+  padding: 0.75rem;
+  border: 1px dashed var(--navy);
+  border-radius: 8px;
+}
+
+@media (min-width: 720px) {
+  .save-form {
+    grid-template-columns: 1fr auto;
+  }
+}
+
+@media (min-width: 960px) {
+  .routine-layout {
+    grid-template-columns: 2fr 1fr;
+  }
+}

@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Build and save your workout routine." />
+    <meta name="description" content="Build, edit, and save your workout routine." />
     <title>RepBuilder | My Routine</title>
     <link rel="icon" href="/images/logo.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -16,7 +16,24 @@
     <header id="site-header"></header>
     <main>
       <h1>My Routine</h1>
-      <p>The routine builder is coming in Week 6.</p>
+      <div class="routine-layout">
+        <section class="panel" aria-labelledby="editor-heading">
+          <h2 id="editor-heading">Current routine</h2>
+          <form id="save-form" class="save-form">
+            <label>Routine name
+              <input type="text" id="routine-name" maxlength="40" placeholder="e.g. Leg day" autocomplete="off" />
+            </label>
+            <button type="submit">Save routine</button>
+          </form>
+          <p id="routine-status" class="status" role="status"></p>
+          <ol id="routine-list" class="routine-list"></ol>
+          <button type="button" id="new-routine" class="secondary">Start a new routine</button>
+        </section>
+        <section class="panel" aria-labelledby="saved-heading">
+          <h2 id="saved-heading">Saved routines</h2>
+          <ul id="saved-list" class="saved-list"></ul>
+        </section>
+      </div>
     </main>
     <footer id="site-footer"></footer>
     <script type="module" src="/js/routine.js"></script>

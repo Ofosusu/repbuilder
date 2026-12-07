@@ -15,6 +15,10 @@ function cardTemplate(exercise) {
         ${exercise.muscles.map((item) => tag(item, "muscle")).join("")}
         ${exercise.equipment.map((item) => tag(item, "equipment")).join("")}
       </ul>
+      <div class="card-actions">
+        <button type="button" class="secondary" data-action="details" data-id="${exercise.id}">Details</button>
+        <button type="button" data-action="add" data-id="${exercise.id}">Add</button>
+      </div>
     </div>
   </li>`;
 }
