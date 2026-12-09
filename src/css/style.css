@@ -411,3 +411,93 @@ button:disabled {
     transition: none;
   }
 }
+
+/* Hover, focus, and opening effects */
+.card {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover,
+.card:focus-within {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgb(20 33 61 / 25%);
+}
+
+button {
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.1s ease;
+}
+
+button:not(:disabled):hover {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--white);
+}
+
+button.secondary:not(:disabled):hover {
+  background: var(--cloud);
+  color: var(--navy);
+}
+
+button:not(:disabled):active {
+  transform: scale(0.97);
+}
+
+#search {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+#search:focus {
+  transform: scale(1.02);
+  box-shadow: 0 0 0 4px rgb(247 127 0 / 30%);
+}
+
+.details[open] {
+  animation: dialog-in 0.25s ease-out;
+}
+
+.details[open]::backdrop {
+  animation: fade-in 0.25s ease-out;
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  button,
+  #search {
+    transition: none;
+  }
+
+  .card:hover,
+  .card:focus-within,
+  #search:focus {
+    transform: none;
+  }
+
+  .details[open],
+  .details[open]::backdrop {
+    animation: none;
+  }
+}
